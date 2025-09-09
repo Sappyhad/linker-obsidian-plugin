@@ -1,11 +1,11 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "linker",
+	"name": "Linker",
 	"version": "1.0.0",
 	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
+	"description": "Automatically creates links between notes and maintains MOC (Map of Content) files by linking notes from specified directories.",
+	"author": "Sappyhad",
+	"authorUrl": "https://github.com/Sappyhad/Linker",
 	"fundingUrl": "https://obsidian.md/pricing",
 	"isDesktopOnly": false
 }
